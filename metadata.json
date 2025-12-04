@@ -1,0 +1,8 @@
+{
+  "name": "ZenOS - AI Yoga Operating System",
+  "description": "A comprehensive AI-powered operating system for Yoga Studios (Management & Subscriber Apps). Features AI analytics, virtual help desk, and seamless check-ins.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
